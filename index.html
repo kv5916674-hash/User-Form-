@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>User Details Form</title>
+        <style>
+            body{
+                background-image: url(Bird.jpg);
+                background-size: cover;
+                background-position: center;
+                background-repeat: no-repeat;
+                font-family: Arial;
+                
+            }
+            form{
+                padding: 20px;
+                gap: 500px;
+                
+            }
+            h2{
+                text-align: center;
+            }
+            button{
+                background-color: green;
+                color: white;
+                border: none;
+                border-radius: 5px;
+                cursor: pointer;
+                transition: box-shadow 0.3s ease;
+                padding: 14px 15px;
+                padding-left: 20px;
+                margin-left: 60px;
+            }
+            button:hover{
+                box-shadow: 0 0 10px rgb(153, 51, 51),0 0 20px yellow;
+                padding: 14px 28px;
+            }
+        </style>
+    </head>
+    <body>
+        <h2>User Details Form</h2>
+        <form>
+            <label for="text">Name:</label>
+            <input type="text" name="name" placeholder="Your Name"><br><br><br>
+
+             <label for="text">Email ID:</label>
+            <input type="text" name="Email" placeholder="Your Email"><br><br><br>
+
+             <label for="text">Contact Number:</label>
+            <input type="text" name="mobile number" placeholder="Mobile Number"><br><br><br>
+
+             <label for="text">Collage:</label>
+             <input type="text" name="collage" placeholder="Collage Name"><br><br><br>
+
+              <label for="text">Year:</label>
+            <input type="radio" name="year" placeholder="Collage Year">2024
+
+            <input type="radio" name="year" placeholder="Collage Year">2025<br><br><br>
+
+            <label for="text">Department:</label>
+            <input type="checkbox" name="department" placeholder="Your Department">B.com
+            <input type="checkbox" name="department" placeholder="Your Department">Botney
+            <input type="checkbox" name="department" placeholder="Your Department">Computer Sceince<br><br><br>
+
+             <label for="text">Select District:</label>
+            <select>
+                <option>Select</option>
+                <option>Madurai</option>
+                <option>Namakkal</option>
+                <option>Trichy</option>
+                <option>Salem</option>
+            </select><br><br><br>
+
+             <label for="text">Comments:</label>
+            <textarea name="Comments">Your Opinion:</textarea><br><br>
+
+                <button>Register</button>
+        </form>
+    </body>
+</html>
